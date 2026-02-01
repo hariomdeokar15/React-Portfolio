@@ -1,0 +1,21 @@
+.app-layout {
+  height: 100vh;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 1.5rem;
+  padding: 1.2rem 2rem;
+  background: #050505;
+  color: #f9fafb;
+}
+
+/* Mobile Responsive Fix */
+@media (max-width: 768px) {
+  .app-layout {
+    grid-template-columns: 1fr;
+    /* single column */
+    height: auto;
+    overflow: visible;
+    padding: 1rem;
+  }
+}

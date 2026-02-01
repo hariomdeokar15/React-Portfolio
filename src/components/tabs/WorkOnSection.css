@@ -1,0 +1,48 @@
+.workon-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+}
+
+.work-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.2rem 1.4rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 18px;
+  border: 1px solid rgba(250, 204, 21, 0.35);
+  backdrop-filter: blur(8px);
+  transition: 0.25s ease;
+  cursor: pointer;
+}
+
+.work-card:hover {
+  transform: translateY(-4px);
+  border-color: #facc15;
+  box-shadow: 0 0 14px rgba(250, 204, 21, 0.35);
+}
+
+.work-icon {
+  font-size: 2.4rem;
+  color: #facc15;
+}
+
+.work-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.work-desc {
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  margin-top: 3px;
+}
+
+@media (max-width: 768px) {
+  .workon-grid {
+    grid-template-columns: 1fr;
+  }
+}

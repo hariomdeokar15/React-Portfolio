@@ -1,0 +1,125 @@
+/* MAIN CONTENT AREA */
+.main-content {
+  background: #0f172a;
+  border-radius: 22px;
+  padding: 2rem 2.5rem;
+  height: calc(100vh - 2rem);
+  overflow-y: auto;
+  width: 100%;
+  scrollbar-width: thin;
+  /* Firefox */
+  scrollbar-color: #facc15 transparent;
+  /* Firefox thumb + transparent track */
+}
+
+/* CUSTOM SCROLLBAR - Chrome, Edge, Safari */
+.main-content::-webkit-scrollbar {
+  width: 10px;
+  /* scrollbar thickness */
+}
+
+.main-content::-webkit-scrollbar-track {
+  background: transparent;
+  /* remove track background */
+}
+
+.main-content::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #fbbf24, #f59e0b, #ef4444);
+  border-radius: 20px;
+  border: 2px solid transparent;
+  /* floating effect */
+}
+
+/* Hover effect */
+.main-content::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #facc15, #f97316, #dc2626);
+}
+
+/* REMOVE SCROLL ARROW BUTTONS */
+.main-content::-webkit-scrollbar-button:single-button {
+  display: none !important;
+  width: 0;
+  height: 0;
+}
+
+/* TABS */
+.tabs-container {
+  display: flex;
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+  padding: 0.5rem;
+  border-radius: 999px;
+  background: #020617;
+  border: 1px solid #334155;
+  width: fit-content;
+}
+
+.tab {
+  background: transparent;
+  border: none;
+  color: #9ca3af;
+  font-size: 0.95rem;
+  cursor: pointer;
+  padding: 0.4rem 1.1rem;
+  border-radius: 999px;
+  transition: 0.2s;
+}
+
+.tab:hover {
+  background: #1f2937;
+  color: #f9fafb;
+}
+
+.tab.active {
+  background: #facc15;
+  color: #000;
+  font-weight: 600;
+}
+
+.content-wrapper {
+  margin-top: 1.8rem;
+}
+
+/* ABOUT SECTION */
+.section-heading {
+  font-size: 2rem;
+  color: #facc15;
+  margin-bottom: 1.2rem;
+}
+
+.about-text {
+  max-width: 850px;
+  font-size: 1.05rem;
+  color: #e2e8f0;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.resume-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 0.55rem 1.4rem;
+  border-radius: 999px;
+  cursor: pointer;
+  margin-bottom: 1.6rem;
+}
+
+.work-title {
+  color: #facc15;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+@media (max-width: 768px) {
+  .main-content {
+    height: auto;
+    margin-top: 1rem;
+    padding: 1.2rem 1rem;
+  }
+
+  .content-wrapper {
+    height: auto;
+    overflow-y: visible;
+    padding-right: 0;
+  }
+}
